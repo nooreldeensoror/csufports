@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Switch Editor</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Switch Port Editor</h1>
+
+      <section class="card">
+        <h2>Add Record</h2>
+        <form id="addForm" class="grid">
+          <label>Port <input name="port" required /></label>
+          <label>VLAN <input name="vlan" required /></label>
+          <label>Datajack <input name="datajack" /></label>
+          <label>Alias <input name="alias" /></label>
+          <label>Room <input name="room" /></label>
+          <button type="submit">Add</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="row">
+          <h2>Records</h2>
+          <button id="refreshBtn" type="button">Refresh</button>
+        </div>
+
+        <div class="tableWrap">
+          <table id="tbl">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Port</th>
+                <th>VLAN</th>
+                <th>Datajack</th>
+                <th>Alias</th>
+                <th>Room</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
